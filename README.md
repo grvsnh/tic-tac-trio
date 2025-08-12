@@ -140,18 +140,21 @@ This project showcases modern web design principles:
 
 ```
 tic-tac-trio/
-├── index.html          # Main HTML file
-├── style.css           # Complete styling
-├── main.js             # Game logic & UI interactions
-├── timer.js            # Timer functionality
-├── state.js            # Game state management
-├── img/                # Screenshots & assets
+├── index.html           # Main HTML file
+├── style.css            # Complete styling
+├── main.js              # Game logic & UI interactions
+├── timer.js             # Timer functionality
+├── state.js             # Game state management
+├── img/                 # Screenshots & assets
 │   ├── dark-start.jpg
 │   ├── dark-game.jpg
 │   ├── light-start.jpg
 │   └── light-game.jpg
-├── README.md           # Project documentation
-└── LICENSE             # GNU GPL v3 license text
+├── README.md            # Project documentation
+├── LICENSE              # GNU GPL v3 license text
+├── .gitignore           # Git ignore rules for untracked files
+├── CONTRIBUTING.md      # Contribution guidelines
+└── CODE_OF_CONDUCT.md   # Contributor covenant code of conduct
 ```
 
 ---
@@ -224,5 +227,3 @@ If you found this project interesting or helpful, please consider:
 **[🎮 Play Tic-Tac-Trio Now](https://grvsnh.github.io/tic-tac-trio)**
 
 _Made with ❤️ and modern web technologies_
-
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=grvsnh.tic-tac-trio)
