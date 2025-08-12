@@ -1,0 +1,30 @@
+# Node modules (if any)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Mac system files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build directories (if you build your project)
+dist/
+build/
+
+# Environment files
+.env
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+Thumbs.db
+Desktop.ini
